@@ -1,0 +1,1013 @@
+[
+  {
+    "id": "star-comprehensive",
+    "name": "Star Comprehensive Insurance Policy",
+    "insurer": "Star Health Insurance",
+    "logo_initial": "SH",
+    "logo_color": "#e85d04",
+    "premium_annual": 12800,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 89.3,
+    "network_hospitals": 14000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "1% of SI per day",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 25,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 405,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": false,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 6500,
+    "individual_premium_36_50": 10200,
+    "individual_premium_51_65": 18500,
+    "pros": [
+      "No co-pay for most age groups",
+      "Very wide hospital network (14,000+)",
+      "Automatic restoration of sum insured",
+      "Covers consumables — rare among peers",
+      "Maternity cover after 2-year wait"
+    ],
+    "cons": [
+      "Room rent capped at 1% of SI (₹5,000/day for 5L policy)",
+      "Mental health not covered",
+      "No OPD benefit",
+      "Pre-existing diseases covered only after 2 years"
+    ],
+    "best_for": [
+      "Young families",
+      "First-time buyers",
+      "People with no existing conditions"
+    ],
+    "hidden_clauses": [
+      "Room rent cap can trigger proportionate deduction — if you take a room costing ₹8,000/day, ALL charges (doctor fees, medicines) are cut proportionately by 37.5%",
+      "Sub-limit of ₹30,000 applies to cataract surgery",
+      "Maternity cover excludes complications of childbirth in the first policy year",
+      "Robotic surgery covered only up to ₹1,00,000 regardless of actual cost"
+    ],
+    "exclusions": [
+      "Cosmetic surgery",
+      "Self-inflicted injuries",
+      "War and nuclear perils",
+      "Non-allopathic treatments (except AYUSH)",
+      "Obesity treatment",
+      "Infertility treatment"
+    ],
+    "score_modifiers": {
+      "family": 10,
+      "young_adult": 8,
+      "diabetic": -3,
+      "senior": -5,
+      "budget_conscious": -2
+    }
+  },
+  {
+    "id": "hdfc-optima-restore",
+    "name": "Optima Restore",
+    "insurer": "HDFC ERGO Health Insurance",
+    "logo_initial": "HE",
+    "logo_color": "#004c97",
+    "premium_annual": 14200,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 91.4,
+    "network_hospitals": 13000,
+    "waiting_period_years": 3,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit (single private AC room)",
+    "maternity_cover": false,
+    "maternity_waiting_years": null,
+    "consumables_cover": false,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 50,
+    "pre_existing_disease_waiting_years": 3,
+    "day_care_procedures": 586,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 7200,
+    "individual_premium_36_50": 12100,
+    "individual_premium_51_65": 21000,
+    "pros": [
+      "No room rent cap — full private room covered",
+      "High claim settlement ratio (91.4%)",
+      "50% NCB bonus — doubles SI in 2 years without claim",
+      "Mental health hospitalisation covered",
+      "Cover for 586 day-care procedures"
+    ],
+    "cons": [
+      "No maternity cover",
+      "Consumables not covered (gloves, syringes billed separately)",
+      "3-year waiting period for pre-existing diseases",
+      "Slightly higher premium vs competitors"
+    ],
+    "best_for": [
+      "Individuals aged 25–45",
+      "People with no pre-existing disease",
+      "Those wanting room rent flexibility"
+    ],
+    "hidden_clauses": [
+      "Restore benefit resets only once per policy year — a second hospitalisation for the same illness does NOT get restored sum",
+      "Consumables exclusion can add ₹10,000–₹40,000 to your out-of-pocket bill",
+      "NCB accrual stops if ANY claim is made — even a ₹500 OPD claim",
+      "Modern treatments (robotic, stem cell) covered at sublimit of 50% of SI"
+    ],
+    "exclusions": [
+      "Cosmetic treatments",
+      "Dental treatment (unless due to accident)",
+      "Vision correction surgery (LASIK)",
+      "Obesity-related procedures",
+      "Experimental treatments",
+      "Consumables and disposables"
+    ],
+    "score_modifiers": {
+      "family": 4,
+      "young_adult": 10,
+      "diabetic": -4,
+      "senior": -6,
+      "budget_conscious": -4
+    }
+  },
+  {
+    "id": "niva-bupa-reassure",
+    "name": "ReAssure 2.0",
+    "insurer": "Niva Bupa Health Insurance",
+    "logo_initial": "NB",
+    "logo_color": "#7b2d8b",
+    "premium_annual": 11500,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 92.7,
+    "network_hospitals": 10000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 50,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 500,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 5800,
+    "individual_premium_36_50": 9800,
+    "individual_premium_51_65": 17500,
+    "pros": [
+      "Highest claim settlement ratio (92.7%) among peers",
+      "No room rent cap",
+      "Consumables covered — rare benefit",
+      "Mental health hospitalisation covered",
+      "Lock-in benefit — insurer cannot cancel policy"
+    ],
+    "cons": [
+      "Smaller hospital network vs Star/HDFC",
+      "Annual premium increases sharply after age 50",
+      "No OPD benefit in base plan",
+      "Critical illness rider sold separately"
+    ],
+    "best_for": [
+      "Young professionals",
+      "Families with maternity needs",
+      "People who prioritise claim reliability"
+    ],
+    "hidden_clauses": [
+      "Restoration only usable for a DIFFERENT illness/injury — not for a second surgery of the same kind",
+      "Maternity cover: normal delivery capped at ₹35,000; C-section at ₹50,000",
+      "HIV/AIDS hospitalisation now covered but only after 2-year waiting period",
+      "Ayurveda/Homeopathy treatments require prior approval (cashless not always available)"
+    ],
+    "exclusions": [
+      "Non-prescription drugs",
+      "Lifestyle diseases (if caused by alcohol/substance abuse)",
+      "Adventure sports injuries (without add-on)",
+      "Cosmetic procedures",
+      "Infertility and surrogacy"
+    ],
+    "score_modifiers": {
+      "family": 12,
+      "young_adult": 9,
+      "diabetic": -2,
+      "senior": -4,
+      "budget_conscious": 4
+    }
+  },
+  {
+    "id": "icici-health-shield",
+    "name": "Health Shield Plus",
+    "insurer": "ICICI Lombard Health Insurance",
+    "logo_initial": "IL",
+    "logo_color": "#f26522",
+    "premium_annual": 13500,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 88.6,
+    "network_hospitals": 10000,
+    "waiting_period_years": 3,
+    "co_pay_percent": 10,
+    "room_rent_limit": "₹5,000/day",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 20,
+    "pre_existing_disease_waiting_years": 3,
+    "day_care_procedures": 520,
+    "domiciliary_cover": true,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 7000,
+    "individual_premium_36_50": 11000,
+    "individual_premium_51_65": 19500,
+    "pros": [
+      "Strong brand trust and quick cashless settlement",
+      "Wide network in metro cities",
+      "OPD coverage available as add-on",
+      "No medical tests required up to age 45"
+    ],
+    "cons": [
+      "10% co-pay on all claims — you always pay 10%",
+      "Room rent cap of ₹5,000/day with proportionate deduction risk",
+      "No restoration benefit — once SI exhausted, no more cover",
+      "Higher premium for seniors"
+    ],
+    "best_for": [
+      "Metro city residents",
+      "ICICI bank customers (bundled discounts)",
+      "Young individuals comfortable with co-pay"
+    ],
+    "hidden_clauses": [
+      "10% co-pay applies even to cashless claims — you pay at checkout",
+      "Room rent cap triggers proportionate deduction on all charges",
+      "Bariatric surgery excluded unless BMI > 40 with comorbidities",
+      "No claim within first 30 days of policy (initial waiting period)"
+    ],
+    "exclusions": [
+      "AYUSH treatments",
+      "Mental health hospitalisation",
+      "Consumables/disposables",
+      "Cosmetic surgery",
+      "Experimental/unproven treatments"
+    ],
+    "score_modifiers": {
+      "family": 5,
+      "young_adult": 5,
+      "diabetic": -6,
+      "senior": -8,
+      "budget_conscious": -5
+    }
+  },
+  {
+    "id": "care-supreme",
+    "name": "Care Supreme",
+    "insurer": "Care Health Insurance",
+    "logo_initial": "CH",
+    "logo_color": "#00a651",
+    "premium_annual": 10200,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 90.2,
+    "network_hospitals": 19000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": false,
+    "maternity_waiting_years": null,
+    "consumables_cover": false,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 50,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 540,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": false,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 5200,
+    "individual_premium_36_50": 8700,
+    "individual_premium_51_65": 15800,
+    "pros": [
+      "Largest hospital network in India (19,000+)",
+      "No room rent cap",
+      "Most affordable for the coverage offered",
+      "Unlimited restoration benefit",
+      "Strong 90.2% claim settlement ratio"
+    ],
+    "cons": [
+      "No maternity cover in base plan",
+      "Consumables not covered",
+      "No mental health cover",
+      "Critical illness not bundled"
+    ],
+    "best_for": [
+      "Budget-conscious buyers",
+      "Singles and couples without maternity need",
+      "People in Tier-2 and Tier-3 cities"
+    ],
+    "hidden_clauses": [
+      "Super top-up plans marketed aggressively at renewal — read before buying",
+      "Restoration is unlimited but resets at policy year end — no carryover",
+      "Telehealth consultations capped at 5 per year",
+      "International coverage available as paid add-on only"
+    ],
+    "exclusions": [
+      "Maternity and newborn complications (base plan)",
+      "Cosmetic and aesthetic treatments",
+      "Dental (unless due to accident)",
+      "Vision correction",
+      "HIV-related treatments (waiting period applies)"
+    ],
+    "score_modifiers": {
+      "family": 3,
+      "young_adult": 9,
+      "diabetic": -1,
+      "senior": 2,
+      "budget_conscious": 12
+    }
+  },
+  {
+    "id": "bajaj-health-guard",
+    "name": "Health Guard Gold",
+    "insurer": "Bajaj Allianz Health Insurance",
+    "logo_initial": "BA",
+    "logo_color": "#0095d9",
+    "premium_annual": 9800,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 87.4,
+    "network_hospitals": 12000,
+    "waiting_period_years": 3,
+    "co_pay_percent": 20,
+    "room_rent_limit": "1% of SI per day",
+    "maternity_cover": true,
+    "maternity_waiting_years": 6,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 10,
+    "pre_existing_disease_waiting_years": 3,
+    "day_care_procedures": 331,
+    "domiciliary_cover": false,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 18, "max": 70 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 4800,
+    "individual_premium_36_50": 8200,
+    "individual_premium_51_65": 14200,
+    "pros": [
+      "One of the lowest premiums in the market",
+      "Available till age 70 (rare)",
+      "Bajaj brand has wide physical presence",
+      "Lifetime renewability"
+    ],
+    "cons": [
+      "20% co-pay on every claim — very high",
+      "6-year waiting period for maternity — essentially unusable",
+      "No restoration benefit",
+      "Room rent cap with proportionate deduction risk",
+      "Lowest claim settlement ratio among compared plans"
+    ],
+    "best_for": [
+      "Extremely budget-limited buyers",
+      "People over 65 (rare coverage)",
+      "As a secondary/top-up policy"
+    ],
+    "hidden_clauses": [
+      "20% co-pay sounds small but equals ₹1,00,000 on a ₹5L claim",
+      "Maternity waiting period of 6 years means most buyers never use it",
+      "Proportionate room rent deduction can multiply your out-of-pocket costs",
+      "Domiciliary treatments excluded — hospitalisation mandatory for all claims"
+    ],
+    "exclusions": [
+      "AYUSH/alternative medicine",
+      "Mental health treatment",
+      "Domiciliary hospitalisation",
+      "Pre-existing until 3 years",
+      "Cosmetic procedures"
+    ],
+    "score_modifiers": {
+      "family": 2,
+      "young_adult": 4,
+      "diabetic": -8,
+      "senior": 1,
+      "budget_conscious": 8
+    }
+  },
+  {
+    "id": "aditya-activ-health",
+    "name": "Activ Health Essential",
+    "insurer": "Aditya Birla Health Insurance",
+    "logo_initial": "AB",
+    "logo_color": "#e31837",
+    "premium_annual": 13200,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 93.8,
+    "network_hospitals": 11000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": false,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 100,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 586,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 6800,
+    "individual_premium_36_50": 10800,
+    "individual_premium_51_65": 19200,
+    "pros": [
+      "Highest claim settlement ratio (93.8%) — industry leader",
+      "100% NCB — can double your SI in just one year",
+      "Unique HealthReturns program rewards healthy behaviour",
+      "No room rent cap",
+      "Mental health and AYUSH both covered"
+    ],
+    "cons": [
+      "No consumables cover",
+      "Premium jumps significantly after 50",
+      "HealthReturns requires active engagement with app",
+      "Critical illness cover is add-on only"
+    ],
+    "best_for": [
+      "Health-conscious, fitness-focused individuals",
+      "Young families planning maternity",
+      "People wanting highest claim reliability"
+    ],
+    "hidden_clauses": [
+      "HealthReturns premium discount requires 10,000+ daily steps tracked via app — manual entry not accepted",
+      "100% NCB doubles your SI but NOT your restoration benefit",
+      "Maternity limit: ₹40,000 normal, ₹60,000 C-section — hospital bills often exceed this",
+      "Mental health cover requires minimum 24-hour hospitalisation"
+    ],
+    "exclusions": [
+      "Consumables and disposables",
+      "Cosmetic and plastic surgery",
+      "Infertility treatments",
+      "Self-inflicted injuries",
+      "Experimental treatments"
+    ],
+    "score_modifiers": {
+      "family": 11,
+      "young_adult": 12,
+      "diabetic": 3,
+      "senior": -3,
+      "budget_conscious": -3
+    }
+  },
+  {
+    "id": "max-bupa-health-companion",
+    "name": "Health Companion Select",
+    "insurer": "Niva Bupa (formerly Max Bupa)",
+    "logo_initial": "MB",
+    "logo_color": "#7b2d8b",
+    "premium_annual": 15600,
+    "sum_insured": 1000000,
+    "claim_settlement_ratio": 92.7,
+    "network_hospitals": 10000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 50,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 500,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 8200,
+    "individual_premium_36_50": 13200,
+    "individual_premium_51_65": 23000,
+    "pros": [
+      "₹10 lakh sum insured — best for critical illnesses",
+      "No room rent cap, no co-pay, consumables covered",
+      "Best-in-class mental health and AYUSH coverage",
+      "Direct claim settlement — no TPA middleman"
+    ],
+    "cons": [
+      "Highest premium in this comparison",
+      "Sum insured of ₹10L may be overkill for most users",
+      "Smaller hospital network vs Care Supreme"
+    ],
+    "best_for": [
+      "High-income professionals",
+      "Families wanting comprehensive cover",
+      "People above 40 wanting future-proof coverage"
+    ],
+    "hidden_clauses": [
+      "Premium nearly doubles when entering the 56-60 age band",
+      "Restore benefit capped at 100% of SI per year — not truly unlimited",
+      "International emergency cover limited to ₹5,00,000",
+      "Newborn baby covered only after 90 days from birth"
+    ],
+    "exclusions": [
+      "Unproven/experimental treatments",
+      "External prosthetics (unless due to accident)",
+      "Dental and vision correction",
+      "Obesity treatment",
+      "War and nuclear perils"
+    ],
+    "score_modifiers": {
+      "family": 14,
+      "young_adult": 4,
+      "diabetic": 5,
+      "senior": 6,
+      "budget_conscious": -8
+    }
+  },
+  {
+    "id": "reliance-health-gain",
+    "name": "Health Gain",
+    "insurer": "Reliance Health Insurance",
+    "logo_initial": "RH",
+    "logo_color": "#1a237e",
+    "premium_annual": 8900,
+    "sum_insured": 300000,
+    "claim_settlement_ratio": 84.2,
+    "network_hospitals": 8000,
+    "waiting_period_years": 4,
+    "co_pay_percent": 10,
+    "room_rent_limit": "₹3,000/day",
+    "maternity_cover": false,
+    "maternity_waiting_years": null,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 10,
+    "pre_existing_disease_waiting_years": 4,
+    "day_care_procedures": 200,
+    "domiciliary_cover": false,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 4500,
+    "individual_premium_36_50": 7500,
+    "individual_premium_51_65": 13500,
+    "pros": [
+      "Very low entry premium",
+      "Good for emergencies in Tier-1 cities",
+      "Simple policy structure"
+    ],
+    "cons": [
+      "Lowest claim settlement ratio (84.2%) — 1 in 6 claims rejected",
+      "Very low ₹3L sum insured — inadequate for hospitalisation",
+      "4-year waiting period for pre-existing diseases",
+      "10% co-pay on every claim",
+      "No restoration — once ₹3L exhausted, no more cover"
+    ],
+    "best_for": [
+      "Absolute minimum budget cases",
+      "Secondary/supplemental coverage",
+      "Healthy young adults under 25"
+    ],
+    "hidden_clauses": [
+      "₹3L SI often inadequate for even moderate surgeries in private hospitals",
+      "84.2% CSR means statistically high claim rejection risk",
+      "4-year waiting period is among the longest — pre-existing diseases barely ever get covered",
+      "Smaller hospital network means limited cashless options"
+    ],
+    "exclusions": [
+      "AYUSH treatments",
+      "Mental health",
+      "Maternity",
+      "Pre-existing (4 years)",
+      "Domiciliary care"
+    ],
+    "score_modifiers": {
+      "family": -5,
+      "young_adult": 2,
+      "diabetic": -10,
+      "senior": -10,
+      "budget_conscious": 6
+    }
+  },
+  {
+    "id": "tata-aig-medicare",
+    "name": "MediCare Premier",
+    "insurer": "Tata AIG Health Insurance",
+    "logo_initial": "TA",
+    "logo_color": "#1c3557",
+    "premium_annual": 14800,
+    "sum_insured": 750000,
+    "claim_settlement_ratio": 91.8,
+    "network_hospitals": 9500,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 25,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 620,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 7800,
+    "individual_premium_36_50": 12500,
+    "individual_premium_51_65": 22000,
+    "pros": [
+      "₹7.5L SI provides strong coverage buffer",
+      "Covers consumables — significant out-of-pocket saving",
+      "Highest day-care procedure count (620+)",
+      "Strong 91.8% claim settlement",
+      "No co-pay, no room rent cap"
+    ],
+    "cons": [
+      "Premium higher vs comparable ₹5L plans",
+      "NCB benefit slower (25% vs some at 50-100%)",
+      "Smaller hospital network vs Care/Star"
+    ],
+    "best_for": [
+      "Professionals aged 30–50",
+      "People wanting high-value cover",
+      "Those with minor pre-existing conditions"
+    ],
+    "hidden_clauses": [
+      "Restoration triggered only when base SI fully exhausted — partial exhaust doesn't count",
+      "Organ donor cover limited to ₹1,00,000",
+      "Air ambulance cover capped at ₹2,50,000",
+      "Telehealth OPD limited to 3 consultations/year in base plan"
+    ],
+    "exclusions": [
+      "Cosmetic procedures",
+      "Infertility and ART",
+      "Unregistered practitioners",
+      "Lifestyle conditions (obesity, alcoholism)",
+      "Self-inflicted injury"
+    ],
+    "score_modifiers": {
+      "family": 10,
+      "young_adult": 7,
+      "diabetic": 4,
+      "senior": 3,
+      "budget_conscious": -4
+    }
+  },
+  {
+    "id": "oriental-happy-family",
+    "name": "Happy Family Floater",
+    "insurer": "Oriental Insurance Co.",
+    "logo_initial": "OI",
+    "logo_color": "#2e7d32",
+    "premium_annual": 7800,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 85.1,
+    "network_hospitals": 6000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "₹4,000/day",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 5,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 142,
+    "domiciliary_cover": false,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 3, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 3800,
+    "individual_premium_36_50": 6500,
+    "individual_premium_51_65": 11000,
+    "pros": [
+      "PSU insurer — government-backed stability",
+      "Among the lowest premiums for family floaters",
+      "Children from age 3 covered",
+      "No co-pay"
+    ],
+    "cons": [
+      "Very limited hospital network (6,000 vs 14,000+)",
+      "Room rent cap with proportionate deduction risk",
+      "Only 142 day-care procedures covered",
+      "Claim settlement ratio below industry average (85.1%)",
+      "Very low NCB accumulation"
+    ],
+    "best_for": [
+      "Lower-income families",
+      "Rural/semi-urban residents (PSU presence)",
+      "Buyers who trust government-run insurers"
+    ],
+    "hidden_clauses": [
+      "Room rent cap applies proportionate deduction to ALL charges including surgeon fees",
+      "Limited day-care procedures means many outpatient procedures NOT covered",
+      "Non-TPA PSU claims can take 30+ days for settlement",
+      "Premium revision at renewal not capped — PSU plans have historically seen large hikes"
+    ],
+    "exclusions": [
+      "AYUSH treatments",
+      "Mental health",
+      "Consumables",
+      "Domiciliary care",
+      "Experimental procedures"
+    ],
+    "score_modifiers": {
+      "family": 6,
+      "young_adult": 1,
+      "diabetic": -4,
+      "senior": -2,
+      "budget_conscious": 9
+    }
+  },
+  {
+    "id": "manipal-cigna-pro",
+    "name": "ProHealth Prime Protect",
+    "insurer": "ManipalCigna Health Insurance",
+    "logo_initial": "MC",
+    "logo_color": "#0077c8",
+    "premium_annual": 16500,
+    "sum_insured": 1000000,
+    "claim_settlement_ratio": 89.7,
+    "network_hospitals": 9500,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 25,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 580,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 8800,
+    "individual_premium_36_50": 14200,
+    "individual_premium_51_65": 24500,
+    "pros": [
+      "₹10L SI with premium-equivalent features",
+      "International emergency treatment covered",
+      "OPD add-on available (rare)",
+      "All features: consumables, mental health, AYUSH"
+    ],
+    "cons": [
+      "Highest premium in the comparison",
+      "Hospital network smaller vs Care/Star",
+      "International cover is limited to emergency"
+    ],
+    "best_for": [
+      "Frequent international travellers",
+      "HNI families",
+      "Comprehensive cover seekers"
+    ],
+    "hidden_clauses": [
+      "International treatment requires prior approval — not available for elective procedures",
+      "OPD add-on is expensive and has sub-limits per visit",
+      "Premium increases of 15–25% at each 5-year age band milestone",
+      "Maternity newborn cover kicks in only 90 days post-delivery"
+    ],
+    "exclusions": [
+      "Cosmetic surgery",
+      "Infertility treatments",
+      "Non-emergency dental",
+      "Adventure sports (without add-on)",
+      "Self-inflicted injuries"
+    ],
+    "score_modifiers": {
+      "family": 12,
+      "young_adult": 5,
+      "diabetic": 6,
+      "senior": 7,
+      "budget_conscious": -10
+    }
+  },
+  {
+    "id": "new-india-mediclaim",
+    "name": "Mediclaim Policy 2012",
+    "insurer": "New India Assurance Co.",
+    "logo_initial": "NI",
+    "logo_color": "#b71c1c",
+    "premium_annual": 7200,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 91.2,
+    "network_hospitals": 9000,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "1% of SI per day",
+    "maternity_cover": false,
+    "maternity_waiting_years": null,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 25,
+    "pre_existing_disease_waiting_years": 4,
+    "day_care_procedures": 140,
+    "domiciliary_cover": true,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 3500,
+    "individual_premium_36_50": 5800,
+    "individual_premium_51_65": 10200,
+    "pros": [
+      "PSU brand with 91.2% claim ratio — reliable for a public sector insurer",
+      "Very affordable premium",
+      "Good for people who want basic, no-frills coverage",
+      "Domiciliary treatment covered"
+    ],
+    "cons": [
+      "4-year waiting period for pre-existing diseases — among longest",
+      "Room rent cap with proportionate deduction risk",
+      "No modern features (no restoration, no consumables, no maternity)",
+      "Policy wording complex and archaic"
+    ],
+    "best_for": [
+      "Budget buyers who trust PSU insurers",
+      "People without pre-existing conditions",
+      "Supplemental coverage"
+    ],
+    "hidden_clauses": [
+      "4-year PED waiting is among the highest in the market",
+      "Room rent cap means proportionate cuts to all charges",
+      "Policy wording allows sub-limits on many procedures that aren't upfront",
+      "Renewal premium increases not transparently communicated"
+    ],
+    "exclusions": [
+      "Maternity",
+      "AYUSH",
+      "Mental health",
+      "Cosmetic",
+      "Obesity"
+    ],
+    "score_modifiers": {
+      "family": 2,
+      "young_adult": 3,
+      "diabetic": -7,
+      "senior": -1,
+      "budget_conscious": 10
+    }
+  },
+  {
+    "id": "digit-health",
+    "name": "Health Care Plus",
+    "insurer": "Go Digit Health Insurance",
+    "logo_initial": "GD",
+    "logo_color": "#ff6b35",
+    "premium_annual": 11200,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 90.1,
+    "network_hospitals": 10500,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "No limit",
+    "maternity_cover": true,
+    "maternity_waiting_years": 2,
+    "consumables_cover": true,
+    "restoration_benefit": true,
+    "no_claim_bonus_percent": 25,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 540,
+    "domiciliary_cover": true,
+    "ayush_cover": true,
+    "mental_health_cover": true,
+    "annual_health_checkup": true,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 5700,
+    "individual_premium_36_50": 9400,
+    "individual_premium_51_65": 16800,
+    "pros": [
+      "Digital-first insurer with fast claim app",
+      "Good value: no room cap, no co-pay, consumables covered",
+      "Excellent mobile app for policy management",
+      "No medical tests up to age 45"
+    ],
+    "cons": [
+      "Newer insurer — less track record than legacy players",
+      "Hospital network growing but not yet largest",
+      "Critical illness not bundled"
+    ],
+    "best_for": [
+      "Tech-savvy millennials",
+      "Self-employed/freelancers",
+      "People who prefer digital-first claim process"
+    ],
+    "hidden_clauses": [
+      "App-based claim process is primary — manual claims are slower",
+      "Pre-approval required for planned admissions > ₹50,000",
+      "AYUSH cover requires NABH-accredited facility",
+      "Maternity waiting period: 2 years, but newborn covered from Day 1"
+    ],
+    "exclusions": [
+      "Infertility",
+      "Cosmetic surgery",
+      "External congenital conditions",
+      "War/nuclear",
+      "Self-inflicted"
+    ],
+    "score_modifiers": {
+      "family": 8,
+      "young_adult": 13,
+      "diabetic": 2,
+      "senior": -2,
+      "budget_conscious": 5
+    }
+  },
+  {
+    "id": "lic-arogya-rakshak",
+    "name": "Arogya Rakshak",
+    "insurer": "LIC Health Insurance",
+    "logo_initial": "LC",
+    "logo_color": "#1b5e20",
+    "premium_annual": 9500,
+    "sum_insured": 500000,
+    "claim_settlement_ratio": 88.0,
+    "network_hospitals": 8500,
+    "waiting_period_years": 2,
+    "co_pay_percent": 0,
+    "room_rent_limit": "₹5,000/day",
+    "maternity_cover": false,
+    "maternity_waiting_years": null,
+    "consumables_cover": false,
+    "restoration_benefit": false,
+    "no_claim_bonus_percent": 20,
+    "pre_existing_disease_waiting_years": 2,
+    "day_care_procedures": 200,
+    "domiciliary_cover": true,
+    "ayush_cover": false,
+    "mental_health_cover": false,
+    "annual_health_checkup": false,
+    "age_range": { "min": 18, "max": 65 },
+    "family_floater_available": true,
+    "individual_premium_18_35": 4800,
+    "individual_premium_36_50": 8000,
+    "individual_premium_51_65": 14500,
+    "pros": [
+      "LIC brand — highest consumer trust in India",
+      "Agent network for personalised policy support",
+      "Affordable premium for LIC brand name"
+    ],
+    "cons": [
+      "Room rent cap with proportionate deduction",
+      "No restoration benefit",
+      "Limited day-care coverage (200 procedures)",
+      "Smaller hospital network vs private insurers",
+      "No maternity, AYUSH, or mental health cover"
+    ],
+    "best_for": [
+      "LIC-loyal customers",
+      "People who prefer agent-based service",
+      "Conservative buyers in smaller cities"
+    ],
+    "hidden_clauses": [
+      "Room rent cap triggers proportionate deduction on ALL bills",
+      "No cashless in many semi-urban hospitals",
+      "LIC health insurance is separate from LIC life — different claim process",
+      "Agent commission can affect advice objectivity"
+    ],
+    "exclusions": [
+      "Maternity",
+      "Mental health",
+      "AYUSH",
+      "Cosmetic procedures",
+      "Infertility"
+    ],
+    "score_modifiers": {
+      "family": 3,
+      "young_adult": 2,
+      "diabetic": -3,
+      "senior": 2,
+      "budget_conscious": 7
+    }
+  }
+]
